@@ -16,6 +16,7 @@ Some projects I built:
 - [Brief](https://brief.hanif.one): AI powered tool to extract follow ups from tasks across multiple work platforms (Slack, Jira, Github etc)
 - [Mirusync](https://mirusync.hanif.one): A cli-based dual way folder sync engine 
 - [Reposizer](https://reposizer.hanif.one): Node based package that shows github repositories analytics
+- [Ayo](https://ayo-line.vercel.app/): An emotive child abuse agent
 - [Vaul](https://vaul.hanif.one): A native desktop application to manage terminal commands easily
 - [Hiro](https://hiro.hanif.one): An AI observability agent designed that manages and generates test coverage for your codebase.
 - [Headline Agent](https://github.com/Hanif-adedotun/ML-Series/tree/main/HEADLINE-AGENT): An AI agent that fetches the latest technology news headline
