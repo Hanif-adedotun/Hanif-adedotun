@@ -12,6 +12,7 @@ I write about facinating concepts 👉 [blog.hanif.one](https://blog.hanif.one)
 Some projects I built:
 
 - [Neurosync](https://www.neurosyncbci.com/): Brain powered control of hardware devices
+- [Grok imessage Harness](https://grok.hanif.one/): An imessage harness for your Grok bots (bring them into the group chats)
 - [Brief](https://brief.hanif.one): AI powered tool to extract follow ups from tasks across multiple work platforms (Slack, Jira, Github etc)
 - [Mirusync](https://mirusync.hanif.one): A cli-based dual way folder sync engine 
 - [Reposizer](https://reposizer.hanif.one): Node based package that shows github repositories analytics
